@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sudarshan Rao Charitable Trust &mdash; Transforming lives through education, healthcare, and community empowerment across India. Founded by Rev. Sudarshan Rao Bonala. Registration No. 28/2026.">
+  <meta name="keywords" content="Sudarshan Rao Charitable Trust, NGO, charity, education, healthcare, community development, Secunderabad, Telangana, India">
+  <meta name="author" content="Sudarshan Rao Charitable Trust">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Sudarshan Rao Charitable Trust &mdash; Transforming Lives, Building Communities">
+  <meta property="og:description" content="Creating lasting impact through education, healthcare, and empowerment programs across India.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+
+  <!-- Theme Color -->
+  <meta name="theme-color" content="#1B4332">
+  <meta name="msapplication-TileColor" content="#1B4332">
+
+  <title>Sudarshan Rao Charitable Trust &mdash; Transforming Lives, Building Communities</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-outline" aria-hidden="true"></div>
+
+    <!-- =============== NAVIGATION =============== -->
+  <nav class="nav" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav__container">
+      <a href="index.html" class="nav__logo" aria-label="Sudarshan Rao Charitable Trust - Home">
+        <span class="nav__logo-icon" aria-hidden="true">SR</span>
+        <span class="nav__logo-text">
+          <span class="nav__logo-name">Sudarshan Rao</span>
+          <span class="nav__logo-sub">Charitable Trust</span>
+        </span>
+      </a>
+
+      <div class="nav__menu" id="nav-menu" role="menubar">
+        <a href="index.html" class="nav__link" role="menuitem">Home</a>
+        <a href="about.html" class="nav__link" role="menuitem">About</a>
+        <a href="founder.html" class="nav__link" role="menuitem">Founder</a>
+        <a href="initiatives.html" class="nav__link" role="menuitem">Initiatives</a>
+        <a href="gallery.html" class="nav__link" role="menuitem">Gallery</a>
+        <a href="events.html" class="nav__link" role="menuitem">Events</a>
+        <a href="contact.html" class="nav__link" role="menuitem">Contact</a>
+        <a href="donate.html" class="nav__cta magnetic-btn" role="menuitem">Donate</a>
+      </div>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+    </div>
+    <div class="nav__overlay" id="nav-overlay"></div>
+  </nav>
+
+  <!-- =============== HERO SECTION =============== -->
+  <section class="hero" id="home" aria-label="Hero">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__slider" id="hero-slider">
+        <div class="hero__slide hero__slide--active" style="background-image: url('assets/gallery-education.png')"></div>
+        <div class="hero__slide" style="background-image: url('assets/gallery-healthcare.png')"></div>
+        <div class="hero__slide" style="background-image: url('assets/gallery-food.png')"></div>
+        <div class="hero__slider-overlay"></div>
+      </div>
+      <div class="hero__gradient-orb hero__gradient-orb--1"></div>
+      <div class="hero__gradient-orb hero__gradient-orb--2"></div>
+      <div class="hero__gradient-orb hero__gradient-orb--3"></div>
+      <canvas id="hero-canvas"></canvas>
+    </div>
+
+    <div class="hero__content">
+      <div class="hero__text">
+        <div class="hero__badge">
+          <span class="hero__badge-dot" aria-hidden="true"></span>
+          Reg. No. 28/2026 Secunderabad
+        </div>
+
+        <h1 class="hero__title">
+          Transforming <em>Lives,</em><br>
+          Building Communities
+        </h1>
+
+        <p class="hero__subtitle">
+          Empowering underprivileged communities across India through sustainable programs in education, healthcare, and holistic development &mdash; creating lasting change for generations.
+        </p>
+
+        <div class="hero__cta-group">
+          <a href="#donate" class="hero__btn hero__btn--primary magnetic-btn">
+            Make a Difference
+            <span class="hero__btn-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a href="#about" class="hero__btn hero__btn--secondary magnetic-btn">
+            Our Story
+          </a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <div class="hero__stat-number">25K+</div>
+            <div class="hero__stat-label">Lives Touched</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-number">150+</div>
+            <div class="hero__stat-label">Projects</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-number">15+</div>
+            <div class="hero__stat-label">Years of Service</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="hero__visual-card">
+          <img src="assets/gallery-community.png" alt="Sudarshan Rao Trust community event" class="hero__visual-image" loading="eager">
+          <div class="hero__visual-overlay"></div>
+          <div class="hero__visual-text">
+            <h3>Compassion in Action</h3>
+            <p>Building bridges of hope across communities</p>
+          </div>
+        </div>
+        <div class="hero__floating-card hero__floating-card--1" aria-hidden="true">
+          <div class="hero__floating-card-icon hero__floating-card-icon--emerald"></div>
+          <div class="hero__floating-card-number">5,000+</div>
+          <div class="hero__floating-card-label">Students Educated</div>
+        </div>
+        <div class="hero__floating-card hero__floating-card--2" aria-hidden="true">
+          <div class="hero__floating-card-icon hero__floating-card-icon--gold"></div>
+          <div class="hero__floating-card-number">50+</div>
+          <div class="hero__floating-card-label">Communities Served</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="hero__scroll-line"></div>
+      <span class="hero__scroll-text">Scroll</span>
+    </div>
+  </section>
+
+  
+
+  
+
+  <!-- =============== IMPACT SECTION =============== -->
+  <section class="impact" id="impact" aria-label="Our Impact">
+    <div class="container container--wide">
+      <div class="impact__header">
+        <span class="section-tag" data-animate="fade-up">Our Impact</span>
+        <h2 class="section-title" data-animate="fade-up" data-delay="100">
+          Numbers That Tell<br>Our Story
+        </h2>
+        <p class="section-subtitle" data-animate="fade-up" data-delay="200">
+          Every number represents a life changed, a community strengthened, and a future brightened.
+        </p>
+      </div>
+
+      <div class="impact__grid">
+        <div class="impact__card" data-animate="fade-up" data-delay="100">
+          <div class="impact__card-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h8a4 4 0 0 0 4-4V3"/><path d="M21 21v-2a4 4 0 0 0-4-4"/></svg></div>
+          <div class="impact__card-number">25K+</div>
+          <div class="impact__card-label">Lives Touched</div>
+        </div>
+        <div class="impact__card" data-animate="fade-up" data-delay="200">
+          <div class="impact__card-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="impact__card-number">150+</div>
+          <div class="impact__card-label">Projects Completed</div>
+        </div>
+        <div class="impact__card" data-animate="fade-up" data-delay="300">
+          <div class="impact__card-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <div class="impact__card-number">50+</div>
+          <div class="impact__card-label">Communities Served</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- = = = = = = = = = = = = = = =  VISION SECTION = = = = = = = = = = = = = = =  -->
+  <section class="vision" id="vision" aria-label="Our Vision">
+    <div class="container container--wide">
+      <div class="vision__header">
+        <span class="section-tag" data-animate="fade-up">Our Vision</span>
+        <h2 class="section-title" data-animate="fade-up" data-delay="100">Our Story</h2>
+        <p class="section-subtitle" data-animate="fade-up" data-delay="200">
+          We envision a world where every individual has the opportunity to thrive.
+        </p>
+      </div>
+
+      <div class="vision__pillars">
+        <div class="vision__pillar" data-animate="fade-up" data-delay="100">
+          <div class="vision__pillar-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h8a4 4 0 0 0 4-4V3"/><path d="M21 21v-2a4 4 0 0 0-4-4"/></svg></div>
+          <h3 class="vision__pillar-title">Empowerment</h3>
+          <p class="vision__pillar-text">Equipping individuals with skills, knowledge, and confidence to transform their own communities.</p>
+        </div>
+        <div class="vision__pillar" data-animate="fade-up" data-delay="200">
+          <div class="vision__pillar-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3 class="vision__pillar-title">Sustainability</h3>
+          <p class="vision__pillar-text">Creating self-sustaining ecosystems of growth that continue to thrive independently.</p>
+        </div>
+        <div class="vision__pillar" data-animate="fade-up" data-delay="300">
+          <div class="vision__pillar-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <h3 class="vision__pillar-title">Inclusivity</h3>
+          <p class="vision__pillar-text">Ensuring no one is left behind &mdash; serving all sections of society with equal dedication.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  
+
+  <!-- =============== TESTIMONIALS SECTION =============== -->
+  <section class="testimonials" id="testimonials" aria-label="Testimonials">
+    <div class="container">
+      <div class="testimonials__header">
+        <span class="section-tag" data-animate="fade-up">Testimonials</span>
+        <h2 class="section-title" data-animate="fade-up" data-delay="100">Voices of Gratitude</h2>
+        <p class="section-subtitle" data-animate="fade-up" data-delay="200">Stories from the lives touched by the Sudarshan Rao Charitable Trust.</p>
+      </div>
+
+      <div class="testimonials__carousel" data-animate="fade-up" data-delay="300">
+        <div class="testimonials__track">
+          <div class="testimonial__card">
+            <div class="testimonial__quote-icon" aria-hidden="true">"</div>
+            <p class="testimonial__text">The trust's education program changed my daughter's life completely. She received a full scholarship and is now pursuing engineering &mdash; something we could never have afforded. We are forever grateful.</p>
+            <div class="testimonial__author">
+              <div class="testimonial__author-avatar" aria-hidden="true">RK</div>
+              <span class="testimonial__author-name">Rajesh Kumar</span>
+              <span class="testimonial__author-role">Parent &amp; Community Member</span>
+            </div>
+          </div>
+
+          <div class="testimonial__card">
+            <div class="testimonial__quote-icon" aria-hidden="true">"</div>
+            <p class="testimonial__text">Thanks to the healthcare initiative, my mother received free treatment for her chronic condition. The doctors were compassionate and professional. This trust truly serves with heart.</p>
+            <div class="testimonial__author">
+              <div class="testimonial__author-avatar" aria-hidden="true">PS</div>
+              <span class="testimonial__author-name">Priya Sharma</span>
+              <span class="testimonial__author-role">Beneficiary Family Member</span>
+            </div>
+          </div>
+
+          <div class="testimonial__card">
+            <div class="testimonial__quote-icon" aria-hidden="true">"</div>
+            <p class="testimonial__text">The skill development programme gave me hope when I had none. I learned tailoring and now run a small business from home, supporting my entire family independently. Thank you, Sudarshan Rao Trust.</p>
+            <div class="testimonial__author">
+              <div class="testimonial__author-avatar" aria-hidden="true">LB</div>
+              <span class="testimonial__author-name">Lakshmi Bai</span>
+              <span class="testimonial__author-role">Skill Development Graduate</span>
+            </div>
+          </div>
+
+          <div class="testimonial__card">
+            <div class="testimonial__quote-icon" aria-hidden="true">"</div>
+            <p class="testimonial__text">Volunteering with this trust has been the most fulfilling experience of my life. The team's dedication and the impact they create is truly extraordinary. It has taught me the real meaning of service.</p>
+            <div class="testimonial__author">
+              <div class="testimonial__author-avatar" aria-hidden="true">AR</div>
+              <span class="testimonial__author-name">Anand Reddy</span>
+              <span class="testimonial__author-role">Long-term Volunteer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonials__controls">
+          <button class="testimonials__prev" aria-label="Previous testimonial">&larr;</button>
+          <div class="testimonials__dots">
+            <button class="testimonials__dot testimonials__dot--active" aria-label="Testimonial 1"></button>
+            <button class="testimonials__dot" aria-label="Testimonial 2"></button>
+            <button class="testimonials__dot" aria-label="Testimonial 3"></button>
+            <button class="testimonials__dot" aria-label="Testimonial 4"></button>
+          </div>
+          <button class="testimonials__next" aria-label="Next testimonial">&rarr;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== VOLUNTEER SECTION =============== -->
+  <section class="volunteer" id="volunteer" aria-label="Volunteer With Us">
+    <div class="volunteer__bg-gradient" aria-hidden="true"></div>
+    <div class="container container--wide">
+      <div class="volunteer__grid">
+        <div class="volunteer__content">
+          <span class="section-tag" data-animate="fade-up">Join Our Mission</span>
+          <h2 class="section-title" data-animate="fade-up" data-delay="100">
+            Be the Change<br>You Wish to See
+          </h2>
+          <p class="volunteer__text" data-animate="fade-up" data-delay="200">
+            Whether you have an hour or a lifetime to give, your contribution makes a real difference. Join our growing family of volunteers and help us create lasting, meaningful change in communities that need it most.
+          </p>
+
+          <div class="volunteer__benefits" data-animate="fade-up" data-delay="300">
+            <div class="volunteer__benefit">
+              <span class="volunteer__benefit-icon" aria-hidden="true"></span>
+              Make a direct, visible impact on underserved communities
+            </div>
+            <div class="volunteer__benefit">
+              <span class="volunteer__benefit-icon" aria-hidden="true"></span>
+              Gain enriching experiences and build meaningful connections
+            </div>
+            <div class="volunteer__benefit">
+              <span class="volunteer__benefit-icon" aria-hidden="true"></span>
+              Flexible volunteer roles &mdash; in-person or remote
+            </div>
+            <div class="volunteer__benefit">
+              <span class="volunteer__benefit-icon" aria-hidden="true"></span>
+              Be part of an award-worthy legacy of compassion
+            </div>
+          </div>
+        </div>
+
+        <div class="volunteer__form-wrapper" data-animate="fade-left" data-delay="200">
+          <h3 class="volunteer__form-title">Register as a Volunteer</h3>
+          <form class="volunteer__form" id="volunteer-form" novalidate>
+            <div class="form__row">
+              <div class="form__group">
+                <label class="form__label" for="vol-name">Full Name</label>
+                <input type="text" class="form__input" id="vol-name" placeholder="Your full name" required>
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="vol-phone">Phone</label>
+                <input type="tel" class="form__input" id="vol-phone" placeholder="+91 XXXXX XXXXX" required>
+              </div>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="vol-email">Email Address</label>
+              <input type="email" class="form__input" id="vol-email" placeholder="your@email.com" required>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="vol-interest">Area of Interest</label>
+              <select class="form__select" id="vol-interest">
+                <option value="" disabled selected>Select your interest</option>
+                <option value="education">Education</option>
+                <option value="healthcare">Healthcare</option>
+                <option value="food">Food Distribution</option>
+                <option value="women">Women Empowerment</option>
+                <option value="youth">Youth Development</option>
+                <option value="community">Community Welfare</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="vol-message">Message (Optional)</label>
+              <textarea class="form__textarea" id="vol-message" placeholder="Tell us why you'd like to volunteer..." rows="3"></textarea>
+            </div>
+            <button type="submit" class="form__btn magnetic-btn">Submit Application</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  
+
+    <!-- =============== FOOTER =============== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container container--wide">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <h3 class="footer__brand-name">Sudarshan Rao Charitable Trust</h3>
+          <p class="footer__brand-text">Empowering communities, transforming lives, and building a future rooted in compassion, dignity, and equal opportunity for all.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-icon" aria-label="Facebook" title="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+            <a href="#" class="footer__social-icon" aria-label="Instagram" title="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a href="#" class="footer__social-icon" aria-label="Twitter" title="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
+            <a href="#" class="footer__social-icon" aria-label="LinkedIn" title="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+            <a href="#" class="footer__social-icon" aria-label="YouTube" title="YouTube"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Quick Links</h4>
+          <nav class="footer__links" aria-label="Footer navigation">
+            <a href="about.html" class="footer__link">About Us</a>
+            <a href="founder.html" class="footer__link">Our Founder</a>
+            <a href="initiatives.html" class="footer__link">Initiatives</a>
+            <a href="gallery.html" class="footer__link">Gallery</a>
+            <a href="events.html" class="footer__link">Events</a>
+          </nav>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Get Involved</h4>
+          <nav class="footer__links" aria-label="Get involved links">
+            <a href="donate.html" class="footer__link">Make a Donation</a>
+            <a href="index.html#volunteer" class="footer__link">Volunteer</a>
+            <a href="contact.html" class="footer__link">Contact Us</a>
+            <a href="#" class="footer__link">Partnerships</a>
+            <a href="#" class="footer__link">Annual Report</a>
+          </nav>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Stay Updated</h4>
+          <p class="footer__newsletter-text">Subscribe to our newsletter for updates on our initiatives and impact stories.</p>
+          <form class="footer__newsletter-form" aria-label="Newsletter subscription">
+            <input type="email" class="footer__newsletter-input" placeholder="Your email address" aria-label="Email for newsletter">
+            <button type="submit" class="footer__newsletter-btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2026 Sudarshan Rao Charitable Trust. All rights reserved.</p>
+        <p class="footer__registration">Registration No.: <span>28/2026</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =============== LIGHTBOX =============== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+    <button class="lightbox__close" aria-label="Close lightbox"></button>
+    <button class="lightbox__nav lightbox__prev" aria-label="Previous image">&larr;</button>
+    <button class="lightbox__nav lightbox__next" aria-label="Next image">&rarr;</button>
+    <img class="lightbox__image" src="" alt="Gallery image full view">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
