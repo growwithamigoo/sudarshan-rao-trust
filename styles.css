@@ -1393,7 +1393,7 @@ input, textarea, select {
    ══════════════════════════════════════════════════════════════ */
 .impact {
   padding: var(--section-padding) 0;
-  background: var(--emerald);
+  background: radial-gradient(circle at top right, #1a4a35 0%, var(--bg-primary) 100%);
   position: relative;
   overflow: hidden;
 }
@@ -1443,28 +1443,33 @@ input, textarea, select {
   text-align: center;
   padding: 40px 20px;
   border-radius: var(--radius-lg);
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  transition: transform var(--transition-fast), background var(--transition-fast);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  transition: transform 0.4s var(--ease-out), background 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out), border 0.4s var(--ease-out);
 }
 
 .impact__card:hover {
-  transform: translateY(-6px);
-  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-10px);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.04) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.2);
 }
 
 .impact__card-icon {
-  width: 56px;
-  height: 56px;
-  margin: 0 auto 20px;
-  border-radius: 16px;
-  background: rgba(212, 175, 55, 0.15);
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 24px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--gold) 0%, #F3E5AB 100%);
+  color: var(--bg-primary);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 24px;
+  font-size: 28px;
+  box-shadow: 0 10px 25px rgba(212, 175, 55, 0.3);
 }
 
 .impact__card-number {
