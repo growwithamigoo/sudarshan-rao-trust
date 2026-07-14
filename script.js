@@ -866,15 +866,15 @@ document.addEventListener('DOMContentLoaded', () => {
     };
   };
 
+  
   /* -----------------------------------------------------------------------
    * 12. FORM HANDLING (.contact__form, .volunteer__form)
    *
    * On submit:
-   *   1. Prevent default
-   *   2. Validate with HTML5 constraint API
-   *   3. Temporarily hide form fields
-   *   4. Show "Thank you" success message
-   *   5. Restore form after 5 seconds
+   *   1. Prevent default & run built-in validation
+   *   2. Extract form values
+   *   3. Format message for WhatsApp
+   *   4. Redirect to WhatsApp API
    * --------------------------------------------------------------------- */
 
   const initFormHandling = () => {
@@ -887,76 +887,44 @@ document.addEventListener('DOMContentLoaded', () => {
       const onSubmit = (e) => {
         e.preventDefault();
 
-        /* Run built-in HTML5 validation */
         if (!form.checkValidity()) {
           form.reportValidity();
           return;
         }
 
-        /* Mark form as succeeded */
-        form.classList.add('form--success');
-
-        /* Create the success message element (re-use if it already exists) */
-        let msg = form.querySelector('.form__success-message');
-        if (!msg) {
-          msg = document.createElement('div');
-          msg.className = 'form__success-message';
-          msg.setAttribute('role', 'alert');
-          msg.innerHTML = `
-            <div style="text-align:center;padding:2rem 1rem;">
-              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48"
-                   viewBox="0 0 24 24" fill="none" stroke="#1b4332" stroke-width="2"
-                   stroke-linecap="round" stroke-linejoin="round"
-                   style="margin-bottom:0.75rem;">
-                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
-                <polyline points="22 4 12 14.01 9 11.01"/>
-              </svg>
-              <h3 style="color:#1b4332;margin:0 0 0.5rem;">Thank You!</h3>
-              <p style="color:#555;margin:0;">Your message has been received.<br>We will get back to you soon.</p>
-            </div>
-          `;
-          form.appendChild(msg);
+        // Extract inputs
+        const name = form.querySelector('input[type="text"]')?.value || 'Guest';
+        const email = form.querySelector('input[type="email"]')?.value || 'Not provided';
+        const phone = form.querySelector('input[type="tel"]')?.value || 'Not provided';
+        
+        let message = '';
+        const textarea = form.querySelector('textarea');
+        if (textarea) {
+          const subject = form.querySelector('#contact-subject')?.value || 'General Inquiry';
+          message = `*New Website Inquiry*\n\n*Name:* ${name}\n*Email:* ${email}\n*Phone:* ${phone}\n*Subject:* ${subject}\n\n*Message:*\n${textarea.value}`;
+        } else {
+          message = `*New Volunteer Sign-Up*\n\n*Name:* ${name}\n*Email:* ${email}\n*Phone:* ${phone}`;
         }
 
-        msg.style.display = 'block';
-        msg.style.opacity = '0';
-        msg.style.transition = 'opacity 0.5s ease';
-
-        /* Temporarily hide all form field groups */
-        const fieldGroups = form.querySelectorAll(
-          'fieldset, .form__group, .form__row, .contact__form-group, .volunteer__form-group'
-        );
-        fieldGroups.forEach((fg) => {
-          fg.style.display = 'none';
-        });
-
-        /* Hide individual form elements (inputs, buttons, labels) */
-        Array.from(form.elements).forEach((el) => {
-          if (el.tagName !== 'FIELDSET') {
-            el.style.display = 'none';
-          }
-        });
-
-        /* Fade in the success message */
-        requestAnimationFrame(() => {
-          msg.style.opacity = '1';
-        });
-
-        /* Restore form after 5 seconds */
-        setTimeout(() => {
-          form.classList.remove('form--success');
-          msg.style.display = 'none';
-
-          fieldGroups.forEach((fg) => {
-            fg.style.display = '';
-          });
-
-          Array.from(form.elements).forEach((el) => {
-            el.style.display = '';
-          });
-
-          form.reset();
-        }, 5000);
+        // WhatsApp API Redirect
+        const whatsappNumber = '919390945695'; // Primary official number
+        const encodedMessage = encodeURIComponent(message);
+        const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+        
+        // Show quick success state then redirect
+        const btn = form.querySelector('button[type="submit"]');
+        if (btn) {
+           const originalText = btn.textContent;
+           btn.textContent = 'Opening WhatsApp...';
+           setTimeout(() => {
+              window.open(whatsappUrl, '_blank');
+              btn.textContent = originalText;
+              form.reset();
+           }, 800);
+        } else {
+           window.open(whatsappUrl, '_blank');
+           form.reset();
+        }
       };
 
       form.addEventListener('submit', onSubmit);
@@ -971,8 +939,7 @@ document.addEventListener('DOMContentLoaded', () => {
       },
     };
   };
-
-  /* -----------------------------------------------------------------------
+/* -----------------------------------------------------------------------
    * 13. HERO GRADIENT ORB ANIMATION (.hero__gradient-orb)
    *
    * Each orb slowly floats in a unique sine-wave pattern using
